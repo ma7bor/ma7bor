@@ -1,7 +1,7 @@
 <h1 align="center">Marouane Achbari · Marwan ACH</h1>
 
 <p align="center">
-  <b>Senior Java Engineer · Oracle Certified Professional (Java SE 17 &amp; 21) · DevSecOps · PhD Candidate in AI &amp; Cybersecurity</b><br>
+  <b>Senior Java Engineer · Oracle Certified (Java SE 17 &amp; 21) · VMware Spring Certified · DevSecOps · PhD Candidate in AI &amp; Cybersecurity</b><br>
   <i>Ten years of shipping Java to production. Now teaching machines to detect attacks and fix them on their own.</i>
 </p>
 
@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
   <img src="https://img.shields.io/badge/DevSecOps-shift--left-critical" alt="DevSecOps">
   <img src="https://img.shields.io/badge/Oracle%20Certified-Java%20SE%2017%20%C2%B7%2021-F80000?logo=oracle&logoColor=white" alt="Oracle Certified Professional Java SE 17 and 21">
+  <img src="https://img.shields.io/badge/VMware%20Certified-Spring%20Professional-6DB33F?logo=spring&logoColor=white" alt="VMware Spring Certified Professional">
   <br>
   <img src="https://img.shields.io/badge/Ph.D.%20(year%203)-AI%20%C3%97%20Cybersecurity%20%C2%B7%20Mohammed%20V%20University%20%C2%B7%20IPSS-006233" alt="Ph.D. year 3, AI and Cybersecurity, Mohammed V University, IPSS">
   <img src="https://img.shields.io/badge/M.S.%20Software%20Engineering-Arizona%20State%20University-8C1D40" alt="M.S. Software Engineering, Arizona State University">
@@ -31,7 +32,7 @@ var me = new Engineer(
     "Marouane Achbari",
     10,
     List.of("8", "11", "17", "21", "25"),   // lambdas → modules → records → virtual threads → whatever's next
-    List.of("Java SE 17", "Java SE 21", "Java EE 7", "MySQL 8.0", "OCI DevOps", "OCI GenAI", "OCI AI Vector Search", "SAFe 6"),
+    List.of("Java SE 17", "Java SE 21", "Java EE 7", "MySQL 8.0", "OCI DevOps", "OCI GenAI", "OCI AI Vector Search", "VMware Spring", "SAFe 6"),
     "AI in cloud configuration management & DevSecOps"
 );
 ```
@@ -58,6 +59,7 @@ var me = new Engineer(
 | ☁️ | **Oracle Cloud Infrastructure 2025 Certified DevOps Professional** | |
 | 🤖 | **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | |
 | 🔎 | **Oracle Cloud Infrastructure AI Vector Search Certified Professional** | |
+| 🌱 | **VMware Spring Certified Professional** | |
 | 🧭 | **Certified SAFe® 6 Practitioner** (Scaled Agile, Inc.) | |
 
 ## 🔬 Research: detect → decide → remediate
