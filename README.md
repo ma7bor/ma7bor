@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/DevSecOps-shift--left-critical" alt="DevSecOps">
   <img src="https://img.shields.io/badge/Oracle%20Certified-Java%20SE%2017%20%C2%B7%2021-F80000?logo=oracle&logoColor=white" alt="Oracle Certified Professional Java SE 17 and 21">
   <br>
-  <img src="https://img.shields.io/badge/Ph.D.%20(year%203)-AI%20%C3%97%20Cybersecurity%20%C2%B7%20Mohammed%20V%20University%20%C2%B7%20IPSS%20Lab-006233" alt="Ph.D. year 3, AI and Cybersecurity, Mohammed V University, IPSS Lab">
+  <img src="https://img.shields.io/badge/Ph.D.%20(year%203)-AI%20%C3%97%20Cybersecurity%20%C2%B7%20Mohammed%20V%20University%20%C2%B7%20IPSS-006233" alt="Ph.D. year 3, AI and Cybersecurity, Mohammed V University, IPSS">
   <img src="https://img.shields.io/badge/M.S.%20Software%20Engineering-Arizona%20State%20University-8C1D40" alt="M.S. Software Engineering, Arizona State University">
 </p>
 
@@ -31,8 +31,8 @@ var me = new Engineer(
     "Marouane Achbari",
     10,
     List.of("8", "11", "17", "21", "25"),   // lambdas → modules → records → virtual threads → whatever's next
-    List.of("Java SE 17", "Java SE 21", "Java EE 7", "MySQL 8.0", "OCI DevOps", "OCI GenAI", "OCI AI Vector Search"),
-    "AI-driven attack detection & automatic remediation"
+    List.of("Java SE 17", "Java SE 21", "Java EE 7", "MySQL 8.0", "OCI DevOps", "OCI GenAI", "OCI AI Vector Search", "SAFe 6"),
+    "AI in cloud configuration management & DevSecOps"
 );
 ```
 
@@ -40,10 +40,12 @@ var me = new Engineer(
 
 | Degree | Field | Institution |
 |---|---|---|
-| **Ph.D.** (third year, in progress) | Artificial Intelligence &amp; Cybersecurity · IPSS Lab | Mohammed V University in Rabat |
+| **Ph.D.** (2024 – now, third year) | AI &amp; Cybersecurity: *Integration of AI in Cloud Configuration Management and DevSecOps* | Mohammed V University, Morocco · IPSS research structure |
 | **M.S.** | Software Engineering | Arizona State University |
 
-📄 Publications and preprints: **[ResearchGate](https://www.researchgate.net/profile/Marouane-Achbari-2)**
+🧪 **Research structure:** Intelligent Processing and Security of Systems (IPSS)<br>
+👨‍🏫 **Part-time lecturer (vacataire):** Python programming · Data analysis · Cybersecurity · Artificial intelligence<br>
+📄 **Publications and preprints:** [ResearchGate](https://www.researchgate.net/profile/Marouane-Achbari-2)
 
 ## 🏅 Certifications
 
@@ -56,14 +58,15 @@ var me = new Engineer(
 | ☁️ | **Oracle Cloud Infrastructure 2025 Certified DevOps Professional** | |
 | 🤖 | **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | |
 | 🔎 | **Oracle Cloud Infrastructure AI Vector Search Certified Professional** | |
+| 🧭 | **Certified SAFe® 6 Practitioner** (Scaled Agile, Inc.) | |
 
 ## 🔬 Research: detect → decide → remediate
 
-I'm in the **third year of a PhD in Artificial Intelligence and Cybersecurity** at **Mohammed V University in Rabat**, in the **IPSS Lab**. My work closes the loop between *seeing* an attack and *fixing* it, without waiting for a human at 3 a.m.
+I'm in the **third year of a PhD in AI and Cybersecurity** at **Mohammed V University** (Morocco), in the **Intelligent Processing and Security of Systems (IPSS)** research structure. My thesis is on **integrating AI into cloud configuration management and DevSecOps**: closing the loop between *seeing* a misconfiguration or an attack and *fixing* it, without waiting for a human at 3 a.m.
 
 ```mermaid
 flowchart LR
-    A[Telemetry<br/>logs · traces · CVE feeds] --> B[AI detection<br/>anomaly + LLM triage]
+    A[Telemetry & cloud config<br/>logs · traces · IaC · CVE feeds] --> B[AI detection<br/>drift · misconfig · anomaly + LLM triage]
     B --> C{Risk & confidence}
     C -- high --> D[Automatic remediation<br/>patch · rollback · isolate]
     C -- uncertain --> E[Human-in-the-loop<br/>explained alert]
@@ -72,7 +75,7 @@ flowchart LR
     F --> A
 ```
 
-**Research interests:** ML/LLM-based intrusion and anomaly detection · automated vulnerability remediation · AI agents with guardrails (harnesses, evals, sandboxes) · LLM fine-tuning for security · securing the ML supply chain.
+**Research interests:** AI for cloud configuration management (IaC drift and misconfiguration) · ML/LLM-based intrusion and anomaly detection · automated vulnerability remediation · AI agents with guardrails (harnesses, evals, sandboxes) · LLM fine-tuning for security · securing the ML supply chain.
 
 ## 🧰 Skills
 
