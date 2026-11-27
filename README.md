@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
   <img src="https://img.shields.io/badge/DevSecOps-shift--left-critical" alt="DevSecOps">
   <img src="https://img.shields.io/badge/PhD-AI%20%C3%97%20Cybersecurity%20(year%203)-6f42c1" alt="PhD year 3">
+  <img src="https://img.shields.io/badge/Ph.D.-Mohammed%20V%20University%20%C2%B7%20IPSS%20Lab-006233" alt="Ph.D., Mohammed V University, IPSS Lab">
   <img src="https://img.shields.io/badge/M.S.%20Software%20Engineering-Arizona%20State%20University-8C1D40" alt="M.S. Software Engineering, Arizona State University">
   <img src="https://img.shields.io/badge/open%20to-collaborations-success" alt="Open to collaborations">
 </p>
@@ -36,14 +37,14 @@ var me = new Engineer(
 
 | Degree | Field | Institution |
 |---|---|---|
-| **Ph.D.** (third year, in progress) | Artificial Intelligence &amp; Cybersecurity | |
+| **Ph.D.** (third year, in progress) | Artificial Intelligence &amp; Cybersecurity · IPSS Lab | Mohammed V University in Rabat |
 | **M.S.** | Software Engineering | Arizona State University |
 
 📄 Publications and preprints: **[ResearchGate](https://www.researchgate.net/profile/Marouane-Achbari-2)**
 
 ## 🔬 Research: detect → decide → remediate
 
-I'm in the **third year of a PhD in Artificial Intelligence and Cybersecurity**. My work closes the loop between *seeing* an attack and *fixing* it, without waiting for a human at 3 a.m.
+I'm in the **third year of a PhD in Artificial Intelligence and Cybersecurity** at **Mohammed V University in Rabat**, in the **IPSS Lab**. My work closes the loop between *seeing* an attack and *fixing* it, without waiting for a human at 3 a.m.
 
 ```mermaid
 flowchart LR
