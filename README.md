@@ -105,7 +105,7 @@ flowchart LR
 
 | Area | Stack |
 |---|---|
-| **Languages** | Java 8 / 11 / 17 / 21 / 25 · JavaScript · TypeScript · SQL · NoSQL · HTML5 · CSS3 · XML · Kotlin · Go (basics) |
+| **Languages** | Java 8 / 11 / 17 / 21 / 25 · JavaScript · TypeScript · **Python** · SQL · NoSQL · HTML5 · CSS3 · XML · Kotlin · Go (basics) |
 | **Backend** | Java EE (J2EE) · Spring Boot · **Quarkus** · **Helidon** · Spring MVC · Spring Data · Spring Security · Spring Batch · Spring Cloud · Hibernate ORM · REST &amp; SOAP · Tomcat · Apache Camel · Nginx |
 | **Architecture** | Microservices · Event-driven · Domain-Driven Design · Monolith modernization · Load balancing · Clustering · Distributed systems |
 | **APIs** | REST API design · GraphQL · API Gateway · Swagger / OpenAPI |
@@ -124,7 +124,8 @@ flowchart LR
 | **Observability** | Prometheus · Grafana · ELK stack · Jaeger · OpenTelemetry |
 | **Security &amp; DevSecOps** | OWASP · OAuth 2.0 · JWT · SAST · DAST · Container scanning · Secrets hygiene · Policy as code |
 | **AI engineering** | AI harnesses &amp; agents · Evals · LLM fine-tuning (LoRA / QLoRA, SFT, preference tuning) · RAG · Vector search · Generative AI on OCI |
-| **BPM** | Camunda BPMN · Cockpit · Forms · REST &amp; Java integration |
+| **BPM &amp; workflow** | **BPMN 2.0** · DMN · CMMN · **Camunda** (7 &amp; 8 / Zeebe, Cockpit, Tasklist, Forms) · **Flowable** · REST &amp; Java integration · Human-task and long-running process orchestration |
+| **Forward Deployed Engineering** | **Python** (FastAPI, pandas, scripting &amp; automation) · Customer-facing delivery · Rapid prototyping &amp; demos · Data and system integration · LLM / AI integration into client workflows · Turning field feedback into product requirements |
 | **Ways of working** | Scrum · Kanban · SAFe · Jira · Confluence · Trello |
 | **Tools &amp; OS** | IntelliJ IDEA · Eclipse · VS Code · Linux/Unix · macOS · Windows |
 | **Leadership** | Technical leadership · Mentoring · Code review · Architecture design · Performance tuning |
