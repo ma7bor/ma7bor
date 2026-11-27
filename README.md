@@ -1,7 +1,7 @@
 <h1 align="center">Marouane Achbari · Marwan ACH</h1>
 
 <p align="center">
-  <b>Senior Java &amp; DevOps Developer · DevSecOps · Oracle Certified (Java SE 17 &amp; 21) · VMware Spring Certified · PhD Researcher in AI &amp; Cybersecurity · Adjunct Lecturer</b><br>
+  <b>Senior Java &amp; DevOps Developer · DevSecOps · Oracle Certified (Java SE 17 &amp; 21, Java EE 7) · VMware Spring Certified · PhD Researcher in AI &amp; Cybersecurity · Adjunct Lecturer</b><br>
   <i>Ten years of shipping Java to production. Now teaching machines to detect attacks and fix them on their own.</i>
 </p>
 
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
   <img src="https://img.shields.io/badge/DevSecOps-shift--left-critical" alt="DevSecOps">
-  <img src="https://img.shields.io/badge/Oracle%20Certified-Java%20SE%2017%20%C2%B7%2021-F80000?logo=oracle&logoColor=white" alt="Oracle Certified Professional Java SE 17 and 21">
+  <img src="https://img.shields.io/badge/Oracle%20Certified-Java%20SE%2017%20%C2%B7%2021%20%C2%B7%20Java%20EE%207-F80000?logo=oracle&logoColor=white" alt="Oracle Certified Professional Java SE 17 and 21">
   <img src="https://img.shields.io/badge/VMware%20Certified-Spring%20Professional-6DB33F?logo=spring&logoColor=white" alt="VMware Spring Certified Professional">
   <br>
   <img src="https://img.shields.io/badge/Ph.D.%20(year%203)-AI%20%C3%97%20Cybersecurity%20%C2%B7%20Mohammed%20V%20University%20%C2%B7%20IPSS-006233" alt="Ph.D. year 3, AI and Cybersecurity, Mohammed V University, IPSS">
