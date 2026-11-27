@@ -1,34 +1,37 @@
 <h1 align="center">Marouane Achbari · Marwan ACH</h1>
 
 <p align="center">
-  <b>Senior Java Engineer · DevSecOps · PhD Candidate in AI &amp; Cybersecurity</b><br>
+  <b>Senior Java Engineer · Oracle Certified Professional (Java SE 17 &amp; 21) · DevSecOps · PhD Candidate in AI &amp; Cybersecurity</b><br>
   <i>Ten years of shipping Java to production. Now teaching machines to detect attacks and fix them on their own.</i>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-8%20→%2011%20→%2017%20→%2021-ED8B00?logo=openjdk&logoColor=white" alt="Java 8 to 21">
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/DevSecOps-shift--left-critical" alt="DevSecOps">
-  <img src="https://img.shields.io/badge/PhD-AI%20%C3%97%20Cybersecurity%20(year%203)-6f42c1" alt="PhD year 3">
-  <img src="https://img.shields.io/badge/Ph.D.-Mohammed%20V%20University%20%C2%B7%20IPSS%20Lab-006233" alt="Ph.D., Mohammed V University, IPSS Lab">
-  <img src="https://img.shields.io/badge/M.S.%20Software%20Engineering-Arizona%20State%20University-8C1D40" alt="M.S. Software Engineering, Arizona State University">
-  <img src="https://img.shields.io/badge/open%20to-collaborations-success" alt="Open to collaborations">
+  <a href="https://www.linkedin.com/in/marouaneachbari/"><img src="https://img.shields.io/badge/LinkedIn-marouaneachbari-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.researchgate.net/profile/Marouane-Achbari-2"><img src="https://img.shields.io/badge/ResearchGate-Marouane%20Achbari-00CCBB?logo=researchgate&logoColor=white" alt="ResearchGate"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.researchgate.net/profile/Marouane-Achbari-2"><img src="https://img.shields.io/badge/ResearchGate-Marouane%20Achbari-00CCBB?logo=researchgate&logoColor=white" alt="ResearchGate"></a>
+  <img src="https://img.shields.io/badge/Java-8%20→%2011%20→%2017%20→%2021%20→%2025-ED8B00?logo=openjdk&logoColor=white" alt="Java 8 to 25">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/DevSecOps-shift--left-critical" alt="DevSecOps">
+  <img src="https://img.shields.io/badge/Oracle%20Certified-Java%20SE%2017%20%C2%B7%2021-F80000?logo=oracle&logoColor=white" alt="Oracle Certified Professional Java SE 17 and 21">
+  <br>
+  <img src="https://img.shields.io/badge/Ph.D.%20(year%203)-AI%20%C3%97%20Cybersecurity%20%C2%B7%20Mohammed%20V%20University%20%C2%B7%20IPSS%20Lab-006233" alt="Ph.D. year 3, AI and Cybersecurity, Mohammed V University, IPSS Lab">
+  <img src="https://img.shields.io/badge/M.S.%20Software%20Engineering-Arizona%20State%20University-8C1D40" alt="M.S. Software Engineering, Arizona State University">
 </p>
 
 ---
 
 ```java
-public record Engineer(String name, int yearsInJava, List<String> javaVersions, String research) {}
+public record Engineer(String name, int yearsInJava, List<String> javaVersions,
+                       List<String> oracleCertified, String research) {}
 
 var me = new Engineer(
     "Marouane Achbari",
     10,
-    List.of("8", "11", "17", "21"),          // lambdas → modules → records → virtual threads
+    List.of("8", "11", "17", "21", "25"),   // lambdas → modules → records → virtual threads → whatever's next
+    List.of("Java SE 17", "Java SE 21", "Java EE 7", "MySQL 8.0", "OCI DevOps", "OCI GenAI", "OCI AI Vector Search"),
     "AI-driven attack detection & automatic remediation"
 );
 ```
@@ -41,6 +44,18 @@ var me = new Engineer(
 | **M.S.** | Software Engineering | Arizona State University |
 
 📄 Publications and preprints: **[ResearchGate](https://www.researchgate.net/profile/Marouane-Achbari-2)**
+
+## 🏅 Certifications
+
+| | Certification | Exam |
+|---|---|---|
+| ☕ | **Oracle Certified Professional: Java SE 21 Developer** | 1Z0-830 |
+| ☕ | **Oracle Certified Professional: Java SE 17 Developer** | 1Z0-829 |
+| ☕ | **Oracle Certified Professional: Java EE 7 Application Developer** | 1Z0-900 |
+| 🐬 | **Oracle Certified Professional: MySQL 8.0 Database Developer** | 1Z0-909 |
+| ☁️ | **Oracle Cloud Infrastructure 2025 Certified DevOps Professional** | |
+| 🤖 | **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | |
+| 🔎 | **Oracle Cloud Infrastructure AI Vector Search Certified Professional** | |
 
 ## 🔬 Research: detect → decide → remediate
 
@@ -57,17 +72,30 @@ flowchart LR
     F --> A
 ```
 
-**Research interests:** ML/LLM-based intrusion and anomaly detection · automated vulnerability remediation · AI agents with guardrails (harnesses, evals, sandboxes) · securing the ML supply chain.
+**Research interests:** ML/LLM-based intrusion and anomaly detection · automated vulnerability remediation · AI agents with guardrails (harnesses, evals, sandboxes) · LLM fine-tuning for security · securing the ML supply chain.
 
-## 🧰 What I build with
+## 🧰 Skills
 
 | Area | Stack |
 |---|---|
-| **Backend (10 yrs)** | Java 8 / 11 / 17 / 21 · Spring Boot · Spring Security · Microservices · REST · Kotlin · Go |
-| **Frontend** | Angular · TypeScript |
-| **DevOps** | Docker · Kubernetes · OpenShift · Terraform (AWS) · CI/CD · GitOps · Observability |
-| **DevSecOps** | Shift-left security · SAST / DAST · dependency & container scanning · secrets hygiene · policy as code |
-| **AI engineering** | AI harnesses & agents · evals · LLM fine-tuning (LoRA / QLoRA, SFT, preference tuning) · RAG |
+| **Languages** | Java 8 / 11 / 17 / 21 / 25 · JavaScript · TypeScript · SQL · NoSQL · HTML5 · CSS3 · XML · Kotlin · Go (basics) |
+| **Backend** | Java EE (J2EE) · Spring Boot · Spring MVC · Spring Data · Spring Security · Spring Batch · Spring Cloud · Hibernate ORM · REST &amp; SOAP · Tomcat · Apache Camel · Nginx |
+| **Architecture** | Microservices · Event-driven · Domain-Driven Design · Monolith modernization · Load balancing · Clustering · Distributed systems |
+| **APIs** | REST API design · GraphQL · API Gateway · Swagger / OpenAPI |
+| **Messaging** | Apache Kafka · RabbitMQ |
+| **Frontend** | Angular (2+) · React · Bootstrap 4/5 · Material Design · PrimeNG |
+| **Data** | MySQL · PostgreSQL · Oracle · MongoDB · Redis · Liquibase · DBeaver |
+| **Performance** | JVM tuning · Database optimization · Caching strategies (Redis) |
+| **Testing &amp; quality** | JUnit 5 · Mockito · Integration &amp; E2E testing · JMeter · SonarQube · Checkstyle · PMD · FindBugs |
+| **Build &amp; VCS** | Maven · Gradle · Jenkins · Git · GitHub · GitLab · Bitbucket |
+| **Cloud &amp; DevOps** | AWS · Oracle Cloud (OCI) · Docker · Kubernetes · Helm · OpenShift · CI/CD (Jenkins, GitLab CI, FluxCD) · Terraform · Ansible · Istio · Cilium |
+| **Observability** | Prometheus · Grafana · ELK stack · Jaeger · OpenTelemetry |
+| **Security &amp; DevSecOps** | OWASP · OAuth 2.0 · JWT · SAST · DAST · Container scanning · Secrets hygiene · Policy as code |
+| **AI engineering** | AI harnesses &amp; agents · Evals · LLM fine-tuning (LoRA / QLoRA, SFT, preference tuning) · RAG · Vector search · Generative AI on OCI |
+| **BPM** | Camunda BPMN · Cockpit · Forms · REST &amp; Java integration |
+| **Ways of working** | Scrum · Kanban · SAFe · Jira · Confluence · Trello |
+| **Tools &amp; OS** | IntelliJ IDEA · Eclipse · VS Code · Linux/Unix · macOS · Windows |
+| **Leadership** | Technical leadership · Mentoring · Code review · Architecture design · Performance tuning |
 
 ## 🌍 Open-source contributions
 
@@ -82,10 +110,15 @@ flowchart LR
 - **DevOps / Cloud:** [devops-capstone-project](https://github.com/ma7bor/devops-capstone-project) · [CI-CD-pipelines-project](https://github.com/ma7bor/CI-CD-pipelines-project) · [Build-and-Deploy-a-Guestbook-App](https://github.com/ma7bor/Build-and-Deploy-a-Guestbook-App-Public) · [deployCrudAppK8s](https://github.com/ma7bor/deployCrudAppK8s)
 - **Infrastructure as Code:** [EC2-terraform](https://github.com/ma7bor/EC2-terraform) · [s3-bucket-operations](https://github.com/ma7bor/s3-bucket-operations) · [configureEc2-withVolume](https://github.com/ma7bor/configureEc2-withVolume)
 - **Kubernetes:** [mongodb_k8s](https://github.com/ma7bor/mongodb_k8s) · [nginx-k8s](https://github.com/ma7bor/nginx-k8s) · [mysql-init-backup-k8s](https://github.com/ma7bor/mysql-init-backup-k8s)
-- **Java & Spring Boot:** [Springboot-login-logout-restapi](https://github.com/ma7bor/Springboot-login-logout-restapi) · [Springboot-mongodb-angularCRUD](https://github.com/ma7bor/Springboot-mongodb-angularCRUD) · [fundsTransfer](https://github.com/ma7bor/fundsTransfer) · [refactoring](https://github.com/ma7bor/refactoring)
+- **Java &amp; Spring Boot:** [Springboot-login-logout-restapi](https://github.com/ma7bor/Springboot-login-logout-restapi) · [Springboot-mongodb-angularCRUD](https://github.com/ma7bor/Springboot-mongodb-angularCRUD) · [fundsTransfer](https://github.com/ma7bor/fundsTransfer) · [refactoring](https://github.com/ma7bor/refactoring)
 
 ## 🤝 Let's talk about
 
 Secure Java platforms at scale · self-healing pipelines · AI agents that are safe to give a terminal to · fine-tuning models on a budget.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/marouaneachbari/">LinkedIn</a> ·
+  <a href="https://www.researchgate.net/profile/Marouane-Achbari-2">ResearchGate</a>
+</p>
 
 <p align="center"><i>"The best incident is the one that was fixed before anyone got paged."</i></p>
