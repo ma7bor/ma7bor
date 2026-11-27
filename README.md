@@ -106,13 +106,17 @@ flowchart LR
 | Area | Stack |
 |---|---|
 | **Languages** | Java 8 / 11 / 17 / 21 / 25 · JavaScript · TypeScript · SQL · NoSQL · HTML5 · CSS3 · XML · Kotlin · Go (basics) |
-| **Backend** | Java EE (J2EE) · Spring Boot · Spring MVC · Spring Data · Spring Security · Spring Batch · Spring Cloud · Hibernate ORM · REST &amp; SOAP · Tomcat · Apache Camel · Nginx |
+| **Backend** | Java EE (J2EE) · Spring Boot · **Quarkus** · **Helidon** · Spring MVC · Spring Data · Spring Security · Spring Batch · Spring Cloud · Hibernate ORM · REST &amp; SOAP · Tomcat · Apache Camel · Nginx |
 | **Architecture** | Microservices · Event-driven · Domain-Driven Design · Monolith modernization · Load balancing · Clustering · Distributed systems |
 | **APIs** | REST API design · GraphQL · API Gateway · Swagger / OpenAPI |
-| **Messaging** | Apache Kafka · RabbitMQ |
+| **Messaging &amp; distributed systems** | Apache Kafka (Kafka Streams, Kafka Connect) · RabbitMQ · Redis · Hazelcast · ZooKeeper · Consul · Resilience4j (circuit breaker, retry, bulkhead) · Distributed caching · Saga &amp; outbox patterns |
 | **Frontend** | Angular (2+) · React · Bootstrap 4/5 · Material Design · PrimeNG |
 | **Data** | MySQL · PostgreSQL · Oracle · MongoDB · Redis · Liquibase · DBeaver |
-| **Performance** | JVM tuning · Database optimization · Caching strategies (Redis) |
+| **JVM performance &amp; memory** | JVM tuning · Heap sizing &amp; memory-leak analysis · Heap / thread dump analysis · JIT · Escape analysis |
+| **Garbage collectors** | Serial · Parallel · CMS · G1 · ZGC (generational) · Shenandoah · Epsilon · GC log analysis &amp; pause-time tuning |
+| **Low latency** | Quarkus · Helidon (SE / MP) · GraalVM native image · Virtual threads (Project Loom) · Reactive (Mutiny, Project Reactor) · Lock-free concurrency |
+| **Profiling &amp; benchmarking** | JFR (Java Flight Recorder) · JDK Mission Control · async-profiler · VisualVM · JMH · JMeter · Gatling |
+| **Data performance** | Query &amp; index optimization · Connection pooling (HikariCP) · Caching strategies (Redis) |
 | **Testing &amp; quality** | JUnit 5 · Mockito · Integration &amp; E2E testing · JMeter · SonarQube · Checkstyle · PMD · FindBugs |
 | **Build &amp; VCS** | Maven · Gradle · Jenkins · Git · GitHub · GitLab · Bitbucket |
 | **Linux &amp; networking** | Linux administration · Networking · Bash scripting |
