@@ -11,7 +11,12 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
   <img src="https://img.shields.io/badge/DevSecOps-shift--left-critical" alt="DevSecOps">
   <img src="https://img.shields.io/badge/PhD-AI%20%C3%97%20Cybersecurity%20(year%203)-6f42c1" alt="PhD year 3">
+  <img src="https://img.shields.io/badge/M.S.%20Software%20Engineering-Arizona%20State%20University-8C1D40" alt="M.S. Software Engineering, Arizona State University">
   <img src="https://img.shields.io/badge/open%20to-collaborations-success" alt="Open to collaborations">
+</p>
+
+<p align="center">
+  <a href="https://www.researchgate.net/profile/Marouane-Achbari-2"><img src="https://img.shields.io/badge/ResearchGate-Marouane%20Achbari-00CCBB?logo=researchgate&logoColor=white" alt="ResearchGate"></a>
 </p>
 
 ---
@@ -26,6 +31,15 @@ var me = new Engineer(
     "AI-driven attack detection & automatic remediation"
 );
 ```
+
+## 🎓 Education
+
+| Degree | Field | Institution |
+|---|---|---|
+| **Ph.D.** (third year, in progress) | Artificial Intelligence &amp; Cybersecurity | |
+| **M.S.** | Software Engineering | Arizona State University |
+
+📄 Publications and preprints: **[ResearchGate](https://www.researchgate.net/profile/Marouane-Achbari-2)**
 
 ## 🔬 Research: detect → decide → remediate
 
