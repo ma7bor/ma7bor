@@ -115,12 +115,12 @@ flowchart LR
 | **Performance** | JVM tuning · Database optimization · Caching strategies (Redis) |
 | **Testing &amp; quality** | JUnit 5 · Mockito · Integration &amp; E2E testing · JMeter · SonarQube · Checkstyle · PMD · FindBugs |
 | **Build &amp; VCS** | Maven · Gradle · Jenkins · Git · GitHub · GitLab · Bitbucket |
+| **Linux &amp; networking** | Linux administration · Networking · Bash scripting |
 | **Cloud &amp; DevOps** | AWS · Oracle Cloud (OCI) · Docker · Kubernetes · Helm · OpenShift · CI/CD (Jenkins, GitLab CI) · GitOps (Argo CD, FluxCD) · Vagrant · Terraform · Ansible · Istio · Cilium |
 | **Observability** | Prometheus · Grafana · ELK stack · Jaeger · OpenTelemetry |
 | **Security &amp; DevSecOps** | OWASP · OAuth 2.0 · JWT · SAST · DAST · Container scanning · Secrets hygiene · Policy as code |
 | **AI engineering** | AI harnesses &amp; agents · Evals · LLM fine-tuning (LoRA / QLoRA, SFT, preference tuning) · RAG · Vector search · Generative AI on OCI |
 | **BPM** | Camunda BPMN · Cockpit · Forms · REST &amp; Java integration |
-| **Training** | JobInTech professional DevOps program: Linux &amp; networking · GitLab / Jenkins CI/CD · Docker &amp; Kubernetes · Terraform &amp; Ansible · Prometheus / Grafana / ELK · Jaeger · DevSecOps scanning · GitOps with Argo CD |
 | **Ways of working** | Scrum · Kanban · SAFe · Jira · Confluence · Trello |
 | **Tools &amp; OS** | IntelliJ IDEA · Eclipse · VS Code · Linux/Unix · macOS · Windows |
 | **Leadership** | Technical leadership · Mentoring · Code review · Architecture design · Performance tuning |
