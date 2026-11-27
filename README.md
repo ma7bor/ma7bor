@@ -1,7 +1,7 @@
 <h1 align="center">Marouane Achbari · Marwan ACH</h1>
 
 <p align="center">
-  <b>PhD Researcher in AI &amp; Cybersecurity · Adjunct Lecturer · Senior Java Engineer · Oracle Certified (Java SE 17 &amp; 21) · VMware Spring Certified · DevSecOps · PhD Candidate in AI &amp; Cybersecurity</b><br>
+  <b>PhD Researcher in AI &amp; Cybersecurity · Adjunct Lecturer · Senior Java Engineer · Oracle Certified (Java SE 17 &amp; 21) · VMware Spring Certified · DevSecOps</b><br>
   <i>Ten years of shipping Java to production. Now teaching machines to detect attacks and fix them on their own.</i>
 </p>
 
