@@ -1,7 +1,7 @@
 <h1 align="center">Marouane Achbari · Marwan ACH</h1>
 
 <p align="center">
-  <b>Senior Java Engineer · Oracle Certified (Java SE 17 &amp; 21) · VMware Spring Certified · DevSecOps · PhD Candidate in AI &amp; Cybersecurity</b><br>
+  <b>PhD Researcher in AI &amp; Cybersecurity · Adjunct Lecturer · Senior Java Engineer · Oracle Certified (Java SE 17 &amp; 21) · VMware Spring Certified · DevSecOps · PhD Candidate in AI &amp; Cybersecurity</b><br>
   <i>Ten years of shipping Java to production. Now teaching machines to detect attacks and fix them on their own.</i>
 </p>
 
@@ -41,12 +41,29 @@ var me = new Engineer(
 
 | Degree | Field | Institution |
 |---|---|---|
-| **Ph.D.** (2024 – now, third year) | AI &amp; Cybersecurity: *Integration of AI in Cloud Configuration Management and DevSecOps* | Mohammed V University, Morocco · IPSS research structure |
+| **Ph.D.** in Computer Science (2024 – now, third year) | AI &amp; Cybersecurity: *Integration of AI in Cloud Configuration Management and DevSecOps* | Mohammed V University, Rabat · IPSS research team |
 | **M.S.** | Software Engineering | Arizona State University |
 
-🧪 **Research structure:** Intelligent Processing and Security of Systems (IPSS)<br>
-👨‍🏫 **Part-time lecturer (vacataire):** Python programming · Data analysis · Cybersecurity · Artificial intelligence<br>
-📄 **Publications and preprints:** [ResearchGate](https://www.researchgate.net/profile/Marouane-Achbari-2)
+🧪 **Research team:** Intelligent Processing and Security of Systems (IPSS), Mohammed V University, Rabat
+
+## 📚 Academic profile
+
+PhD researcher in Computer Science, applying **artificial intelligence to cloud configuration management, DevSecOps, microservices security and resilient cloud-native systems**. I combine research and teaching with years of industry work designing Java/Spring microservices, CI/CD workflows, cloud infrastructure and security automation.
+
+**Publications**
+- 📘 Co-author of a **Springer book chapter on AI-enabled microservices security**
+- 📄 Co-author of **peer-reviewed research on AI in software development**
+- 🔗 Full list: [ResearchGate](https://www.researchgate.net/profile/Marouane-Achbari-2)
+
+## 👨‍🏫 Teaching &amp; mentoring
+
+**Adjunct Lecturer / Professeur vacataire**: programming, data analysis, cybersecurity and artificial intelligence for undergraduate and graduate students.
+
+- 🐳 **Cloud &amp; virtualisation labs:** Docker, Vagrant
+- 🛡️ **Cybersecurity:** network access control, ACL / CBAC, web security (XSS)
+- ☕ **Java:** programming and concurrency
+- 🧑‍🔬 Practical sessions, lab exercises and **student-project supervision**
+- 🤝 **Mentoring:** designing hands-on exercises and helping learners turn software-engineering and security concepts into working projects
 
 ## 🏅 Certifications
 
@@ -64,7 +81,7 @@ var me = new Engineer(
 
 ## 🔬 Research: detect → decide → remediate
 
-I'm in the **third year of a PhD in AI and Cybersecurity** at **Mohammed V University** (Morocco), in the **Intelligent Processing and Security of Systems (IPSS)** research structure. My thesis is on **integrating AI into cloud configuration management and DevSecOps**: closing the loop between *seeing* a misconfiguration or an attack and *fixing* it, without waiting for a human at 3 a.m.
+I'm in the **third year of a PhD in Computer Science (AI &amp; Cybersecurity)** at **Mohammed V University, Rabat**, in the **IPSS** research team. My thesis is on **integrating AI into cloud configuration management and DevSecOps**: closing the loop between *seeing* a misconfiguration or an attack and *fixing* it, without waiting for a human at 3 a.m.
 
 ```mermaid
 flowchart LR
@@ -77,7 +94,12 @@ flowchart LR
     F --> A
 ```
 
-**Research interests:** AI for cloud configuration management (IaC drift and misconfiguration) · ML/LLM-based intrusion and anomaly detection · automated vulnerability remediation · AI agents with guardrails (harnesses, evals, sandboxes) · LLM fine-tuning for security · securing the ML supply chain.
+**Research interests**
+- ⚙️ AI-driven **cloud configuration management**, configuration **drift detection** and **continuous compliance**
+- 🔐 **DevSecOps automation**, **Infrastructure-as-Code security** and security testing in CI/CD pipelines
+- 🧩 **AI-enabled microservices security**, threat detection and security across the software lifecycle
+- 🏭 **IIoT and Cyber-Physical Systems security**: real-time detection and **autonomous response**
+- 🤖 **Trustworthy and agentic AI for software engineering**, including LLM-based tools and workflows
 
 ## 🧰 Skills
 
@@ -93,11 +115,12 @@ flowchart LR
 | **Performance** | JVM tuning · Database optimization · Caching strategies (Redis) |
 | **Testing &amp; quality** | JUnit 5 · Mockito · Integration &amp; E2E testing · JMeter · SonarQube · Checkstyle · PMD · FindBugs |
 | **Build &amp; VCS** | Maven · Gradle · Jenkins · Git · GitHub · GitLab · Bitbucket |
-| **Cloud &amp; DevOps** | AWS · Oracle Cloud (OCI) · Docker · Kubernetes · Helm · OpenShift · CI/CD (Jenkins, GitLab CI, FluxCD) · Terraform · Ansible · Istio · Cilium |
+| **Cloud &amp; DevOps** | AWS · Oracle Cloud (OCI) · Docker · Kubernetes · Helm · OpenShift · CI/CD (Jenkins, GitLab CI) · GitOps (Argo CD, FluxCD) · Vagrant · Terraform · Ansible · Istio · Cilium |
 | **Observability** | Prometheus · Grafana · ELK stack · Jaeger · OpenTelemetry |
 | **Security &amp; DevSecOps** | OWASP · OAuth 2.0 · JWT · SAST · DAST · Container scanning · Secrets hygiene · Policy as code |
 | **AI engineering** | AI harnesses &amp; agents · Evals · LLM fine-tuning (LoRA / QLoRA, SFT, preference tuning) · RAG · Vector search · Generative AI on OCI |
 | **BPM** | Camunda BPMN · Cockpit · Forms · REST &amp; Java integration |
+| **Training** | JobInTech professional DevOps program: Linux &amp; networking · GitLab / Jenkins CI/CD · Docker &amp; Kubernetes · Terraform &amp; Ansible · Prometheus / Grafana / ELK · Jaeger · DevSecOps scanning · GitOps with Argo CD |
 | **Ways of working** | Scrum · Kanban · SAFe · Jira · Confluence · Trello |
 | **Tools &amp; OS** | IntelliJ IDEA · Eclipse · VS Code · Linux/Unix · macOS · Windows |
 | **Leadership** | Technical leadership · Mentoring · Code review · Architecture design · Performance tuning |
