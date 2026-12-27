@@ -37,6 +37,48 @@ var me = new Engineer(
 );
 ```
 
+## 🚀 Featured projects
+
+**AI agent security**
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**WARDEN**](https://github.com/ma7bor/warden) | Keeps an AI penetration-testing agent inside its signed scope: a gate, an egress proxy and kernel rules it can't switch off. Blocks 46 of the 51 network-scope violations in an offline replay of the ScopeJudge dataset; misuse inside an allowed app needs other controls. | Rust · eBPF |
+| [**Toolscope**](https://github.com/ma7bor/toolscope) | Gives each MCP tool call only the files, programs and hosts it needs, enforced by the Linux kernel, so a prompt-injected agent can't read your SSH keys. Research prototype. | Go · eBPF LSM |
+| [**agent-guard**](https://github.com/ma7bor/agent-guard) | Scans the instruction files that coding agents trust (`CLAUDE.md`, `AGENTS.md`, MCP configs) for hidden or malicious orders before the agent starts. | JavaScript |
+
+**AI infrastructure, cryptography and containers**
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**moe-a2a-bench**](https://github.com/ma7bor/moe-a2a-bench) | Benchmarks the all-to-all traffic behind Mixture-of-Experts inference over NCCL and NVSHMEM. Its CUDA combine kernel is 1.4× faster than PyTorch ops on 2× T4. | Python · CUDA |
+| [**pqscan**](https://github.com/ma7bor/pqscan) | Finds cryptography that a quantum computer would break, in code, key files and live TLS/SSH servers, and writes a CBOM or SARIF report. | Rust |
+| [**ocidiff**](https://github.com/ma7bor/ocidiff) | Runs the same containers through runc, crun and youki and shows where they disagree: 18 of 110 cases. | Go |
+
+## 🌍 Open-source contributions
+
+**30 merged pull requests in 15 projects** (December 2026):
+
+| Project | Contribution | Merged |
+|---|---|---|
+| [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | AI red teaming: detect more leaked credentials, internal hosts and invisible characters | [#5325](https://github.com/microsoft/PyRIT/pull/5325), [#5339](https://github.com/microsoft/PyRIT/pull/5339), [#5340](https://github.com/microsoft/PyRIT/pull/5340), [#5342](https://github.com/microsoft/PyRIT/pull/5342) |
+| [sonos/tract](https://github.com/sonos/tract) | Neural network inference in Rust: correct empty slices | [#4006](https://github.com/sonos/tract/pull/4006) |
+| [spcl/HPCAgent-Bench](https://github.com/spcl/HPCAgent-Bench) | ETH Zürich benchmark of AI agents on HPC code: the timer audit also refuses Fortran clock and process calls | [#332](https://github.com/spcl/HPCAgent-Bench/pull/332) |
+| [multikernel/sandlock](https://github.com/multikernel/sandlock) | Process sandbox: network rules for IPv4-mapped IPv6 addresses | [#402](https://github.com/multikernel/sandlock/pull/402) |
+| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) | GPU shader translator: correct CUDA, HIP, Metal, GLSL and WGSL output | [#3249](https://github.com/CrossGL/crosstl/pull/3249), [#5220](https://github.com/CrossGL/crosstl/pull/5220), [#5221](https://github.com/CrossGL/crosstl/pull/5221), [#5223](https://github.com/CrossGL/crosstl/pull/5223), [#5332](https://github.com/CrossGL/crosstl/pull/5332), [#5335](https://github.com/CrossGL/crosstl/pull/5335), [#5371](https://github.com/CrossGL/crosstl/pull/5371), [#5380](https://github.com/CrossGL/crosstl/pull/5380), [#5445](https://github.com/CrossGL/crosstl/pull/5445) |
+| [hierynomus/sshj](https://github.com/hierynomus/sshj) | Java SSH library: post-quantum ML-DSA keys | [#1094](https://github.com/hierynomus/sshj/pull/1094) |
+| [cbomkit/sonar-cryptography](https://github.com/cbomkit/sonar-cryptography) | Detect the Java KEM and KDF APIs, correct key types in the CBOM | [#582](https://github.com/cbomkit/sonar-cryptography/pull/582), [#583](https://github.com/cbomkit/sonar-cryptography/pull/583) |
+| [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) | Erase X25519 decapsulation keys from memory | [#438](https://github.com/RustCrypto/KEMs/pull/438) |
+| [securego/gosec](https://github.com/securego/gosec) | Go security scanner: fewer false alarms in rule G115 | [#1850](https://github.com/securego/gosec/pull/1850) |
+| [cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian) | Azure metric filter: percentile option | [#11382](https://github.com/cloud-custodian/cloud-custodian/pull/11382) |
+| [ansible-collections/community.general](https://github.com/ansible-collections/community.general) | Terraform module: report pending changes | [#13425](https://github.com/ansible-collections/community.general/pull/13425), [#13591](https://github.com/ansible-collections/community.general/pull/13591) |
+| [eunomia-bpf/agentsight](https://github.com/eunomia-bpf/agentsight) | AI agent observability: export tool calls to OpenTelemetry | [#285](https://github.com/eunomia-bpf/agentsight/pull/285) |
+| [redixhq/redix](https://github.com/redixhq/redix) | Redis-compatible server in Rust: correct replies for LMPOP, LINSERT and BITPOS | [#1](https://github.com/redixhq/redix/pull/1), [#2](https://github.com/redixhq/redix/pull/2), [#9](https://github.com/redixhq/redix/pull/9) |
+| [dfa1/rocksdb-ffm](https://github.com/dfa1/rocksdb-ffm) | Validate keys passed as Java memory segments | [#405](https://github.com/dfa1/rocksdb-ffm/pull/405) |
+| [cilium/tetragon](https://github.com/cilium/tetragon) | eBPF security monitoring: upgrade notes | [#6166](https://github.com/cilium/tetragon/pull/6166) |
+
+Also: [Soup](https://github.com/MakazhanAlpamys/Soup) (LLM fine-tuning): judge-URL diagnostics and tests from [#2253](https://github.com/MakazhanAlpamys/Soup/pull/2253), landed through #3295, credited in CONTRIBUTORS.
+
 ## 🎓 Education
 
 | Degree | Field | Institution |
@@ -130,15 +172,7 @@ flowchart LR
 | **Tools &amp; OS** | IntelliJ IDEA · Eclipse · VS Code · Linux/Unix · macOS · Windows |
 | **Leadership** | Technical leadership · Mentoring · Code review · Architecture design · Performance tuning |
 
-## 🌍 Open-source contributions
-
-| Project | Contribution | Status |
-|---|---|---|
-| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) | Metal codegen: scalar geometric calls ([#3249](https://github.com/CrossGL/crosstl/pull/3249)) | ✅ merged |
-| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) | CUDA: 64-bit `uint64_t` atomics ([#5220](https://github.com/CrossGL/crosstl/pull/5220)) | 🔄 in review |
-| [Soup](https://github.com/MakazhanAlpamys/Soup) (LLM fine-tuning from one YAML) | Judge-URL diagnostics + regression tests ([#2253](https://github.com/MakazhanAlpamys/Soup/pull/2253), landed via #3295) | ✅ on main · credited in CONTRIBUTORS |
-
-## 📂 Featured work
+## 📂 Earlier work and training projects
 
 - **DevOps / Cloud:** [devops-capstone-project](https://github.com/ma7bor/devops-capstone-project) · [CI-CD-pipelines-project](https://github.com/ma7bor/CI-CD-pipelines-project) · [Build-and-Deploy-a-Guestbook-App](https://github.com/ma7bor/Build-and-Deploy-a-Guestbook-App-Public) · [deployCrudAppK8s](https://github.com/ma7bor/deployCrudAppK8s)
 - **Infrastructure as Code:** [EC2-terraform](https://github.com/ma7bor/EC2-terraform) · [s3-bucket-operations](https://github.com/ma7bor/s3-bucket-operations) · [configureEc2-withVolume](https://github.com/ma7bor/configureEc2-withVolume)
