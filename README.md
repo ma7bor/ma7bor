@@ -46,6 +46,7 @@ var me = new Engineer(
 | [**WARDEN**](https://github.com/ma7bor/warden) | Keeps an AI penetration-testing agent inside its signed scope: a gate, an egress proxy and kernel rules it can't switch off. Blocks 46 of the 51 network-scope violations in an offline replay of the ScopeJudge dataset; misuse inside an allowed app needs other controls. | Rust · eBPF |
 | [**Toolscope**](https://github.com/ma7bor/toolscope) | Gives each MCP tool call only the files, programs and hosts it needs, enforced by the Linux kernel, so a prompt-injected agent can't read your SSH keys. Research prototype. | Go · eBPF LSM |
 | [**agent-guard**](https://github.com/ma7bor/agent-guard) | Scans the instruction files that coding agents trust (`CLAUDE.md`, `AGENTS.md`, MCP configs) for hidden or malicious orders before the agent starts. | JavaScript |
+| [**agent-gate**](https://github.com/ma7bor/agent-gate) | Two small study implementations: labels that stop untrusted text from steering an agent's tool calls, and a kill switch replicated with Raft, tested in simulation with crashes and network failures. | Python |
 
 **AI infrastructure, cryptography and containers**
 
